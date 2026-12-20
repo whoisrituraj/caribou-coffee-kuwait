@@ -52,6 +52,14 @@ Rewards and wallet balances answer different questions. The rewards screen shows
 <img width="19%" src="google-play-5.png" alt="Android · Track preparation and pickup time">
 </p>
 
+## One branch, two customer journeys
+
+A nearby coffeehouse can be the right destination for a walk-in customer and the wrong one for someone collecting an order. I would use proximity to suggest a branch during discovery, then keep the chosen pickup branch visible through checkout and tracking. If the customer moves, I would ask before changing that choice.
+
+A useful design review would start with two branches on the same street. Ask a guest to select one, switch away from the app and return. Can they identify the pickup branch without restarting the order?
+
+[See a proposed launch checklist for this journey](https://github.com/whoisrituraj/product-management-playbook#7-launch-and-distribution)
+
 ## How I’d evaluate the experience
 
 I’d test whether a customer can find the right branch, then recognize that same branch before placing a pickup order. A fast checkout still fails the customer if the coffee is waiting across town.
